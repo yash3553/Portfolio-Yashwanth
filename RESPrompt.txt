@@ -1,0 +1,24 @@
+**Prompt:**
+
+> Act as a senior frontend developer and UI/UX designer. Build a modern, responsive personal portfolio website for me.
+>
+> **Requirements:**
+>
+> * Use HTML, CSS, and JavaScript (no frameworks unless specified).
+> * Clean, minimal, professional design with smooth animations.
+> * Sections: Hero, About Me, Skills, Projects, Experience, Contact.
+> * Include a responsive navbar and footer.
+> * Add subtle hover effects and scroll animations.
+> * Optimize for mobile, tablet, and desktop.
+> * Use semantic HTML and accessible design.
+> * Include placeholder content that I can easily replace.
+> * Comment the code clearly.
+>
+> **Design Style:** modern, glassmorphism + gradient accents + soft shadows.
+>
+> **Output format:**
+>
+> 1. Folder structure
+> 2. Full code for each file
+> 3. Instructions to run locally
+> 4. Suggestions to deploy online
